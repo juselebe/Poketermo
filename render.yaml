@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: poketermo
+    runtime: node
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 24.19.0
+      - key: DATA_DIR
+        value: /data
+      - key: MAX_STUDENTS
+        value: "300"
+      - key: ADMIN_USER
+        value: Juselebe
+      - key: ADMIN_PASS
+        value: "1098711808"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "1"
+    disk:
+      name: poketermo-data
+      mountPath: /data
+      sizeGB: 1

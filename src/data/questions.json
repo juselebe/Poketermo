@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "q_l0_f1",
+    "topic": "ley_cero_primera",
+    "difficulty": "facil",
+    "prompt": "¿Qué establece la Ley Cero de la Termodinámica?",
+    "options": [
+      "La energía del universo es constante",
+      "Si dos cuerpos están en equilibrio térmico con un tercero, están en equilibrio térmico entre sí",
+      "La entropía de un cristal perfecto a 0 K es cero",
+      "El calor fluye espontáneamente del cuerpo frío al caliente"
+    ],
+    "correctIndex": 1,
+    "formula": "T_A = T_C  y  T_B = T_C  ⇒  T_A = T_B",
+    "explanation": "La Ley Cero fundamenta la medición de temperatura mediante termómetros: dos sistemas en equilibrio térmico con un tercero comparten la misma temperatura."
+  },
+  {
+    "id": "q_l0_f2",
+    "topic": "ley_cero_primera",
+    "difficulty": "facil",
+    "prompt": "Según la convención estándar ΔU = Q − W, ¿qué significan Q < 0 y W > 0 para un sistema cerrado?",
+    "options": [
+      "Entra calor al sistema y se realiza trabajo sobre él",
+      "Sale calor del sistema y el sistema realiza trabajo sobre el entorno",
+      "Sale calor del sistema y el entorno realiza trabajo sobre él",
+      "Entra calor al sistema y el sistema realiza trabajo"
+    ],
+    "correctIndex": 1,
+    "formula": "ΔU = Q − W",
+    "explanation": "En la convención ΔU = Q − W, Q positivo entra al sistema (Q < 0 sale) y W positivo es trabajo hecho por el sistema hacia el entorno."
+  },
+  {
+    "id": "q_l0_f3",
+    "topic": "ley_cero_primera",
+    "difficulty": "facil",
+    "prompt": "¿Cuál de las siguientes propiedades es intensiva (independiente de la masa del sistema)?",
+    "options": [
+      "Volumen total (V)",
+      "Energía interna total (U)",
+      "Temperatura (T)",
+      "Entropía total (S)"
+    ],
+    "correctIndex": 2,
+    "formula": "Propiedad intensiva ≠ f(m)",
+    "explanation": "Temperatura, presión y densidad son propiedades intensivas porque no cambian al dividir el sistema; volumen, U y S totales son extensivas."
+  },
+  {
+    "id": "q_l0_f4",
+    "topic": "ley_cero_primera",
+    "difficulty": "facil",
+    "prompt": "En un recipiente rígido (volumen constante) sin flecha ni trabajo eléctrico, ¿cuánto vale el trabajo de frontera?",
+    "options": [
+      "Igual al calor transferido",
+      "Igual a P·V",
+      "Cero",
+      "Negativo"
+    ],
+    "correctIndex": 2,
+    "formula": "W_b = ∫ P dV = 0  (si dV = 0)",
+    "explanation": "El trabajo de frontera requiere desplazamiento de la frontera (dV ≠ 0). En un tanque rígido dV = 0, por lo que W_b = 0."
+  },
+  {
+    "id": "q_l0_m1",
+    "topic": "ley_cero_primera",
+    "difficulty": "medio",
+    "prompt": "Un sistema cerrado sigue un ciclo termodinámico completo (regresa al estado inicial) y entrega 120 kJ de trabajo neto. ¿Cuál fue la transferencia neta de calor Q_neto?",
+    "options": [
+      "0 kJ",
+      "+120 kJ (entra calor al sistema)",
+      "−120 kJ (sale calor del sistema)",
+      "Depende de la trayectoria del ciclo"
+    ],
+    "correctIndex": 1,
+    "formula": "∮ dU = 0  ⇒  Q_neto = W_neto",
+    "explanation": "Como U es función de estado, en todo ciclo ΔU_ciclo = 0. Por la Primera Ley, Q_neto = W_neto = +120 kJ."
+  },
+  {
+    "id": "q_l0_m2",
+    "topic": "ley_cero_primera",
+    "difficulty": "medio",
+    "prompt": "Un fluido en un cilindro-émbolo se expande a presión constante (isobáricamente) desde V₁ hasta V₂. ¿Qué representa el trabajo de frontera en un diagrama P-V?",
+    "options": [
+      "La pendiente de la línea horizontal",
+      "El área rectangular debajo de la línea entre V₁ y V₂",
+      "La diferencia de presiones P₂ − P₁",
+      "Cero, porque la presión es constante"
+    ],
+    "correctIndex": 1,
+    "formula": "W_b = ∫ P dV = P(V₂ − V₁)",
+    "explanation": "El trabajo de frontera cuasiestático equivale al área bajo la curva del proceso en el diagrama P-V; a presión constante es el rectángulo P·ΔV.",
+    "diagram": "pv_isobaric"
+  },
+  {
+    "id": "q_l0_m3",
+    "topic": "ley_cero_primera",
+    "difficulty": "medio",
+    "prompt": "¿Por qué para un gas ideal el calor específico a presión constante (c_p) es siempre mayor que a volumen constante (c_v)?",
+    "options": [
+      "Porque a presión constante la temperatura no cambia",
+      "Porque además de elevar la energía interna, el gas debe realizar trabajo de expansión",
+      "Porque a volumen constante la masa disminuye",
+      "Porque c_v vale cero para gases ideales"
+    ],
+    "correctIndex": 1,
+    "formula": "c_p − c_v = R",
+    "explanation": "A presión constante parte del calor suministrado se invierte en trabajo de frontera P·ΔV al expandirse el gas, por lo que requiere más energía por cada kelvin de incremento."
+  },
+  {
+    "id": "q_l0_m4",
+    "topic": "ley_cero_primera",
+    "difficulty": "medio",
+    "prompt": "Una habitación perfectamente aislada (adiabática) y sellada contiene un refrigerador encendido con la puerta abierta. Después de varias horas, ¿qué pasa con la temperatura del aire en la habitación?",
+    "options": [
+      "Disminuye porque el refrigerador absorbe calor",
+      "Permanece exactamente constante",
+      "Aumenta debido al trabajo eléctrico que ingresa al recinto",
+      "Oscila alrededor de 0 °C"
+    ],
+    "correctIndex": 2,
+    "formula": "ΔU_hab = Q − W = 0 − (−W_elec) = +W_elec > 0",
+    "explanation": "Tomando la habitación completa como sistema cerrado adiabático (Q = 0), entra energía eléctrica (W < 0 en ΔU = Q − W), incrementando la energía interna y la temperatura."
+  },
+  {
+    "id": "q_l0_d1",
+    "topic": "ley_cero_primera",
+    "difficulty": "dificil",
+    "prompt": "Un sistema cerrado recibe 450 kJ de calor mientras realiza 180 kJ de trabajo de expansión, pero además un agitador interno introduce 30 kJ de trabajo de flecha sobre el sistema. ¿Cuál es ΔU?",
+    "options": [
+      "+240 kJ",
+      "+300 kJ",
+      "+600 kJ",
+      "−300 kJ"
+    ],
+    "correctIndex": 1,
+    "formula": "ΔU = Q − W_neto = Q − (W_b − W_flecha)",
+    "explanation": "W_neto saliente = 180 − 30 = +150 kJ. Entonces ΔU = 450 − 150 = +300 kJ."
+  },
+  {
+    "id": "q_l0_d2",
+    "topic": "ley_cero_primera",
+    "difficulty": "dificil",
+    "prompt": "Un cilindro-émbolo contiene gas que se expande a presión constante de 250 kPa desde 0.12 m³ hasta 0.32 m³. ¿Cuánto trabajo de frontera realiza el gas?",
+    "options": [
+      "30 kJ",
+      "50 kJ",
+      "80 kJ",
+      "500 kJ"
+    ],
+    "correctIndex": 1,
+    "formula": "W_b = P(V₂ − V₁)",
+    "explanation": "W_b = 250 kPa × (0.32 − 0.12) m³ = 250 × 0.20 = 50 kJ (pues 1 kPa·m³ = 1 kJ).",
+    "diagram": "pv_isobaric"
+  },
+  {
+    "id": "q_l0_d3",
+    "topic": "ley_cero_primera",
+    "difficulty": "dificil",
+    "prompt": "Un tanque rígido bien aislado contiene 2 kg de agua líquida (c = 4.18 kJ/(kg·K)) a 20 °C. Una resistencia eléctrica disipa 167.2 kJ dentro del agua. ¿Cuál es la temperatura final aproximada?",
+    "options": [
+      "25 °C",
+      "30 °C",
+      "40 °C",
+      "60 °C"
+    ],
+    "correctIndex": 2,
+    "formula": "W_elec,entrada = m·c·(T₂ − T₁)",
+    "explanation": "ΔT = 167.2 / (2 × 4.18) = 167.2 / 8.36 = 20 K. Por lo tanto T₂ = 20 + 20 = 40 °C."
+  },
+  {
+    "id": "q_l0_d4",
+    "topic": "ley_cero_primera",
+    "difficulty": "dificil",
+    "prompt": "En un tanque rígido se calientan 3 kg de aire (c_v = 0.718 kJ/(kg·K)) de 300 K a 500 K. ¿Cuánto calor se transfirió al aire?",
+    "options": [
+      "143.6 kJ",
+      "430.8 kJ",
+      "603.0 kJ",
+      "861.6 kJ"
+    ],
+    "correctIndex": 1,
+    "formula": "Q = ΔU = m·c_v·(T₂ − T₁)  (W = 0)",
+    "explanation": "Como es un tanque rígido, W = 0. Así Q = 3 × 0.718 × (500 − 300) = 3 × 0.718 × 200 = 430.8 kJ."
+  },
+  {
+    "id": "q_gas_f1",
+    "topic": "gases_ideales_reales",
+    "difficulty": "facil",
+    "prompt": "Al utilizar la ecuación de estado del gas ideal PV = nR_uT, ¿en qué unidad debe expresarse obligatoriamente la temperatura T?",
+    "options": [
+      "Grados Celsius (°C)",
+      "Grados Fahrenheit (°F)",
+      "Escala absoluta (Kelvin o Rankine)",
+      "Cualquier escala lineal"
+    ],
+    "correctIndex": 2,
+    "formula": "T(K) = T(°C) + 273.15",
+    "explanation": "La ley del gas ideal es proporcional a la temperatura termodinámica absoluta (K en el SI, R en el sistema inglés)."
+  },
+  {
+    "id": "q_gas_f2",
+    "topic": "gases_ideales_reales",
+    "difficulty": "facil",
+    "prompt": "¿Bajo qué condiciones un gas real se aproxima mejor al comportamiento de un gas ideal?",
+    "options": [
+      "Baja presión y alta temperatura respecto al punto crítico",
+      "Alta presión y baja temperatura cerca de la condensación",
+      "Exactamente en el punto crítico",
+      "Presión alta y volumen específico muy pequeño"
+    ],
+    "correctIndex": 0,
+    "formula": "P_R = P/P_cr ≪ 1  y  T_R = T/T_cr ≫ 1",
+    "explanation": "A baja presión y alta temperatura las moléculas están muy separadas y tienen alta energía cinética, haciendo despreciables su volumen propio y las fuerzas intermoleculares."
+  },
+  {
+    "id": "q_gas_f3",
+    "topic": "gases_ideales_reales",
+    "difficulty": "facil",
+    "prompt": "¿Cuál es la definición del factor de compresibilidad Z?",
+    "options": [
+      "Z = P·T / (R·v)",
+      "Z = P·v / (R·T)",
+      "Z = R·T / (P·v)",
+      "Z = c_p / c_v"
+    ],
+    "correctIndex": 1,
+    "formula": "Z = (P·v) / (R·T)",
+    "explanation": "El factor de compresibilidad Z = Pv/(RT) mide la desviación respecto al gas ideal (donde Z = 1). También equivale a v_real / v_ideal."
+  },
+  {
+    "id": "q_gas_f4",
+    "topic": "gases_ideales_reales",
+    "difficulty": "facil",
+    "prompt": "En la ecuación de Van der Waals (P + a/v²)(v − b) = RT, ¿qué representa físicamente la constante 'a'?",
+    "options": [
+      "El volumen ocupado por las moléculas",
+      "Las fuerzas de atracción intermolecular",
+      "La masa molar del gas",
+      "El calor específico a volumen constante"
+    ],
+    "correctIndex": 1,
+    "formula": "(P + a/v²)(v − b) = RT",
+    "explanation": "El término a/v² corrige la reducción de presión debida a las atracciones intermoleculares, mientras que 'b' corrige el volumen excluido por el tamaño finito molecular."
+  },
+  {
+    "id": "q_gas_m1",
+    "topic": "gases_ideales_reales",
+    "difficulty": "medio",
+    "prompt": "¿Qué enuncia el Principio de Estados Correspondientes en gases reales?",
+    "options": [
+      "Todos los gases tienen el mismo factor Z a la misma presión atmosférica",
+      "Todos los gases tienen aproximadamente el mismo factor Z a iguales presión reducida (P_R) y temperatura reducida (T_R)",
+      "Todos los gases tienen el mismo punto crítico",
+      "Todo gas real cumple PV = RT cuando Z < 1"
+    ],
+    "correctIndex": 1,
+    "formula": "P_R = P/P_cr ,  T_R = T/T_cr  ⇒  Z ≈ f(P_R, T_R)",
+    "explanation": "Al normalizar P y T con las propiedades críticas (P_cr, T_cr), los gases muestran un comportamiento casi universal en la carta generalizada de compresibilidad."
+  },
+  {
+    "id": "q_gas_m2",
+    "topic": "gases_ideales_reales",
+    "difficulty": "medio",
+    "prompt": "Si en cierto estado de alta presión un gas real tiene un factor de compresibilidad Z = 0.80, ¿qué significa esto respecto a su volumen específico real frente al calculado como gas ideal?",
+    "options": [
+      "El volumen real es 20 % menor que el predicho por gas ideal",
+      "El volumen real es 20 % mayor que el predicho por gas ideal",
+      "El volumen real es 80 % mayor que el ideal",
+      "Ambos volúmenes son iguales"
+    ],
+    "correctIndex": 0,
+    "formula": "Z = v_real / v_ideal",
+    "explanation": "Como Z = Pv/(RT) = v_real / v_ideal, un valor Z = 0.80 indica v_real = 0.80·v_ideal (20 % menor por predominio de fuerzas atractivas)."
+  },
+  {
+    "id": "q_gas_m3",
+    "topic": "gases_ideales_reales",
+    "difficulty": "medio",
+    "prompt": "Un tanque rígido contiene gas ideal a 300 K y 200 kPa. Si se calienta hasta 600 K, ¿cuál será la nueva presión?",
+    "options": [
+      "100 kPa",
+      "300 kPa",
+      "400 kPa",
+      "600 kPa"
+    ],
+    "correctIndex": 2,
+    "formula": "P₂/P₁ = T₂/T₁  (V y m constantes)",
+    "explanation": "A masa y volumen constantes, P es directamente proporcional a T absoluta: P₂ = 200 × (600 / 300) = 400 kPa."
+  },
+  {
+    "id": "q_gas_m4",
+    "topic": "gases_ideales_reales",
+    "difficulty": "medio",
+    "prompt": "¿Cuándo suele ser Z > 1 en un gas real?",
+    "options": [
+      "A presiones extremadamente altas donde domina la repulsión por el volumen finito molecular (b)",
+      "A presiones muy cercanas al vacío absoluto",
+      "Únicamente dentro de la región de saturación bifásica",
+      "Cuando la temperatura está muy por debajo de T_cr a baja presión"
+    ],
+    "correctIndex": 0,
+    "formula": "Z > 1  ⇒  v_real > RT/P",
+    "explanation": "A presiones muy elevadas, el volumen propio de las moléculas impide que el gas se comprima tanto como un gas puntual ideal, resultando v_real > v_ideal y Z > 1."
+  },
+  {
+    "id": "q_gas_d1",
+    "topic": "gases_ideales_reales",
+    "difficulty": "dificil",
+    "prompt": "Un recipiente rígido de 0.5 m³ contiene aire (R = 0.287 kJ/(kg·K)) a 287 kPa y 300 K. ¿Cuál es la masa de aire en el recipiente?",
+    "options": [
+      "0.60 kg",
+      "1.67 kg",
+      "2.50 kg",
+      "5.00 kg"
+    ],
+    "correctIndex": 1,
+    "formula": "m = (P·V) / (R·T)",
+    "explanation": "m = (287 kPa × 0.5 m³) / (0.287 kJ/(kg·K) × 300 K) = 143.5 / 86.1 = 1.667 ≈ 1.67 kg."
+  },
+  {
+    "id": "q_gas_d2",
+    "topic": "gases_ideales_reales",
+    "difficulty": "dificil",
+    "prompt": "El nitrógeno tiene P_cr = 3.39 MPa y T_cr = 126.2 K. Si se encuentra a 6.78 MPa y 252.4 K, ¿cuáles son su presión y temperatura reducidas (P_R, T_R)?",
+    "options": [
+      "P_R = 0.5, T_R = 0.5",
+      "P_R = 2.0, T_R = 2.0",
+      "P_R = 2.0, T_R = 0.5",
+      "P_R = 3.39, T_R = 126.2"
+    ],
+    "correctIndex": 1,
+    "formula": "P_R = P / P_cr  ,  T_R = T / T_cr",
+    "explanation": "P_R = 6.78 / 3.39 = 2.0 y T_R = 252.4 / 126.2 = 2.0."
+  },
+  {
+    "id": "q_gas_d3",
+    "topic": "gases_ideales_reales",
+    "difficulty": "dificil",
+    "prompt": "Un gas con R = 0.20 kJ/(kg·K) se encuentra a P = 4000 kPa, T = 400 K y tiene un volumen específico medido v = 0.017 m³/kg. ¿Cuál es su factor de compresibilidad Z?",
+    "options": [
+      "0.75",
+      "0.85",
+      "1.00",
+      "1.18"
+    ],
+    "correctIndex": 1,
+    "formula": "Z = (P·v) / (R·T)",
+    "explanation": "Z = (4000 × 0.017) / (0.20 × 400) = 68 / 80 = 0.85."
+  },
+  {
+    "id": "q_gas_d4",
+    "topic": "gases_ideales_reales",
+    "difficulty": "dificil",
+    "prompt": "Calcula la presión que predice la ecuación de Van der Waals para 1 kmol de un gas en v̄ = 0.5 m³/kmol a T = 300 K, si a = 150 kPa·(m³/kmol)², b = 0.04 m³/kmol y R_u = 8.314 kJ/(kmol·K). (Nota: v̄ − b = 0.46).",
+    "options": [
+      "4822 kPa",
+      "5422 kPa",
+      "6022 kPa",
+      "4988 kPa"
+    ],
+    "correctIndex": 0,
+    "formula": "P = R_u·T/(v̄ − b) − a/v̄²",
+    "explanation": "R_u·T/(v̄ − b) = (8.314 × 300)/0.46 = 2494.2 / 0.46 ≈ 5422.2 kPa. Luego a/v̄² = 150 / 0.25 = 600 kPa. Así P = 5422.2 − 600 ≈ 4822 kPa."
+  },
+  {
+    "id": "q_pf_f1",
+    "topic": "procesos_fases",
+    "difficulty": "facil",
+    "prompt": "Durante la ebullición de agua pura a presión atmosférica constante (101.325 kPa), ¿qué ocurre con su temperatura mientras coexisten líquido y vapor?",
+    "options": [
+      "Aumenta continuamente hasta 373 °C",
+      "Permanece constante en la temperatura de saturación (100 °C)",
+      "Disminuye por la pérdida de calor latente",
+      "Cambia linealmente con la calidad x"
+    ],
+    "correctIndex": 1,
+    "formula": "T = T_sat(P) = cte durante cambio de fase",
+    "explanation": "En una sustancia pura a presión constante, la temperatura permanece fija en T_sat durante todo el cambio de fase; el calor añadido se invierte en calor latente h_fg.",
+    "diagram": "ts_dome"
+  },
+  {
+    "id": "q_pf_f2",
+    "topic": "procesos_fases",
+    "difficulty": "facil",
+    "prompt": "¿Cómo se define el título o calidad (x) de una mezcla líquido-vapor saturada?",
+    "options": [
+      "Fracción de volumen ocupada por el líquido",
+      "Razón de la masa de vapor entre la masa total de la mezcla",
+      "Razón de la masa de líquido entre la masa de vapor",
+      "Temperatura dividida entre la temperatura crítica"
+    ],
+    "correctIndex": 1,
+    "formula": "x = m_vapor / (m_líquido + m_vapor)",
+    "explanation": "La calidad x ∈ [0, 1] es la fracción másica de vapor en la mezcla saturada (x = 0 líquido saturado; x = 1 vapor saturado).",
+    "diagram": "ts_dome"
+  },
+  {
+    "id": "q_pf_f3",
+    "topic": "procesos_fases",
+    "difficulty": "facil",
+    "prompt": "¿Qué representa el punto crítico en un diagrama T-v o P-v de una sustancia pura?",
+    "options": [
+      "El punto donde coexisten sólido, líquido y vapor",
+      "El estado límite superior donde el líquido saturado y el vapor saturado se vuelven idénticos",
+      "La temperatura mínima de congelación",
+      "El estado de mínima energía interna posible"
+    ],
+    "correctIndex": 1,
+    "formula": "En el punto crítico: v_f = v_g  y  h_fg = 0",
+    "explanation": "En el punto crítico (para el agua 22.06 MPa y 373.95 °C), las propiedades del líquido y vapor saturados convergen y desaparece la distinción entre ambas fases.",
+    "diagram": "ts_dome"
+  },
+  {
+    "id": "q_pf_f4",
+    "topic": "procesos_fases",
+    "difficulty": "facil",
+    "prompt": "En un proceso adiabático reversible de un gas ideal (PV^k = cte), ¿qué magnitud es igual a cero?",
+    "options": [
+      "El trabajo W",
+      "El cambio de temperatura ΔT",
+      "La transferencia de calor Q",
+      "El cambio de presión ΔP"
+    ],
+    "correctIndex": 2,
+    "formula": "Q = 0  ⇒  ΔU = −W",
+    "explanation": "Un proceso adiabático ocurre sin transferencia de calor (Q = 0). En una expansión adiabática el gas realiza trabajo a costa de su energía interna, enfriándose.",
+    "diagram": "pv_adiabatic"
+  },
+  {
+    "id": "q_pf_m1",
+    "topic": "procesos_fases",
+    "difficulty": "medio",
+    "prompt": "Partiendo de un mismo estado (P₁, V₁) en un diagrama P-V, un gas ideal con k = 1.4 se expande hasta el volumen V₂ = 2V₁ de dos formas: (A) isotérmica y (B) adiabática. ¿Qué curva queda más abajo y produce menor trabajo?",
+    "options": [
+      "La expansión isotérmica queda más abajo",
+      "La expansión adiabática queda más abajo porque T disminuye",
+      "Ambas siguen exactamente la misma curva",
+      "La adiabática produce más trabajo porque PV^k > PV"
+    ],
+    "correctIndex": 1,
+    "formula": "|dP/dV|_adiab = k·(P/V) > |dP/dV|_isot = P/V",
+    "explanation": "Al expandirse adiabáticamente (Q = 0), el gas se enfría, la presión cae más rápido (pendiente k veces mayor) y el área bajo la curva (trabajo) es menor.",
+    "diagram": "pv_adiabatic"
+  },
+  {
+    "id": "q_pf_m2",
+    "topic": "procesos_fases",
+    "difficulty": "medio",
+    "prompt": "Un estado del agua a 200 kPa tiene una entalpía h = 2900 kJ/kg. Sabiendo que a 200 kPa h_f = 504.7 kJ/kg y h_g = 2706.3 kJ/kg, ¿en qué región se encuentra?",
+    "options": [
+      "Líquido comprimido",
+      "Mezcla saturada líquido-vapor",
+      "Vapor saturado seco",
+      "Vapor sobrecalentado"
+    ],
+    "correctIndex": 3,
+    "formula": "h > h_g(P)  ⇒  Vapor sobrecalentado",
+    "explanation": "Como la entalpía del estado (2900 kJ/kg) supera la del vapor saturado h_g (2706.3 kJ/kg) a esa presión, el agua está en la región de vapor sobrecalentado.",
+    "diagram": "ts_dome"
+  },
+  {
+    "id": "q_pf_m3",
+    "topic": "procesos_fases",
+    "difficulty": "medio",
+    "prompt": "Un gas ideal se expande isotérmicamente de V₁ a 2V₁. ¿Qué ocurre con su energía interna ΔU y con el calor Q?",
+    "options": [
+      "ΔU > 0 y Q = 0",
+      "ΔU = 0 y Q = W_b > 0",
+      "ΔU < 0 y Q < 0",
+      "ΔU = W_b y Q = 0"
+    ],
+    "correctIndex": 1,
+    "formula": "ΔT = 0  ⇒  ΔU = 0  ⇒  Q = W_b = mRT·ln(V₂/V₁)",
+    "explanation": "En un gas ideal u = u(T). Al ser isotérmico ΔU = 0, y por la Primera Ley todo el calor absorbido se transforma en trabajo de expansión (Q = W_b > 0).",
+    "diagram": "pv_isothermal"
+  },
+  {
+    "id": "q_pf_m4",
+    "topic": "procesos_fases",
+    "difficulty": "medio",
+    "prompt": "Si aumenta la presión de ebullición de una caldera (como en una olla a presión o planta térmica), ¿qué pasa con T_sat y con el calor latente de vaporización h_fg?",
+    "options": [
+      "T_sat aumenta y h_fg disminuye",
+      "T_sat disminuye y h_fg aumenta",
+      "Ambos aumentan indefinidamente",
+      "Ambos permanecen constantes"
+    ],
+    "correctIndex": 0,
+    "formula": "P↑  ⇒  T_sat↑  y  h_fg = (h_g − h_f)↓",
+    "explanation": "Al subir la presión, se necesita mayor temperatura para hervir (T_sat sube), mientras la campana de saturación se estrecha reduciendo h_fg hasta hacerse 0 en el punto crítico."
+  },
+  {
+    "id": "q_pf_d1",
+    "topic": "procesos_fases",
+    "difficulty": "dificil",
+    "prompt": "Un tanque contiene 4 kg de mezcla saturada agua-vapor a 100 kPa: 1 kg de líquido saturado y 3 kg de vapor saturado. Si h_f = 417.5 kJ/kg y h_g = 2675.0 kJ/kg, ¿cuál es la entalpía específica promedio h?",
+    "options": [
+      "981.9 kJ/kg",
+      "1546.3 kJ/kg",
+      "2110.6 kJ/kg",
+      "2257.5 kJ/kg"
+    ],
+    "correctIndex": 2,
+    "formula": "x = m_g / m_total  ;  h = h_f + x·(h_g − h_f)",
+    "explanation": "Calidad x = 3 / (1 + 3) = 0.75. h_fg = 2675.0 − 417.5 = 2257.5 kJ/kg. Entonces h = 417.5 + 0.75 × 2257.5 = 417.5 + 1693.125 = 2110.6 kJ/kg.",
+    "diagram": "ts_dome"
+  },
+  {
+    "id": "q_pf_d2",
+    "topic": "procesos_fases",
+    "difficulty": "dificil",
+    "prompt": "Aire (k = 1.4) a T₁ = 300 K se comprime adiabáticamente y reversiblemente desde P₁ = 100 kPa hasta P₂ = 800 kPa (2³). Sabiendo que 8^(0.2857) ≈ 1.811, ¿cuál es la temperatura final T₂?",
+    "options": [
+      "385 K",
+      "543 K",
+      "600 K",
+      "900 K"
+    ],
+    "correctIndex": 1,
+    "formula": "T₂ = T₁ · (P₂ / P₁)^((k−1)/k)",
+    "explanation": "(k − 1)/k = 0.4 / 1.4 = 0.2857. T₂ = 300 × (800 / 100)^(0.2857) = 300 × 1.811 ≈ 543 K."
+  },
+  {
+    "id": "q_pf_d3",
+    "topic": "procesos_fases",
+    "difficulty": "dificil",
+    "prompt": "Un cilindro contiene 2 kg de un gas ideal (R = 0.30 kJ/(kg·K)) a 400 K que se expande isotérmicamente duplicando su volumen (ln 2 ≈ 0.693). ¿Cuánto trabajo realiza el gas?",
+    "options": [
+      "83.2 kJ",
+      "166.3 kJ",
+      "240.0 kJ",
+      "346.5 kJ"
+    ],
+    "correctIndex": 1,
+    "formula": "W_b = m·R·T·ln(V₂ / V₁)",
+    "explanation": "W_b = 2 × 0.30 × 400 × ln(2) = 240 × 0.693 ≈ 166.3 kJ.",
+    "diagram": "pv_isothermal"
+  },
+  {
+    "id": "q_pf_d4",
+    "topic": "procesos_fases",
+    "difficulty": "dificil",
+    "prompt": "En un cilindro adiabático, 1.5 kg de aire (c_v = 0.718 kJ/(kg·K)) se expanden realizando trabajo y su temperatura cae de 700 K a 500 K. ¿Cuál es el trabajo producido por el aire?",
+    "options": [
+      "143.6 kJ",
+      "215.4 kJ",
+      "301.5 kJ",
+      "−215.4 kJ"
+    ],
+    "correctIndex": 1,
+    "formula": "W = −ΔU = m·c_v·(T₁ − T₂)",
+    "explanation": "Con Q = 0, W = −m·c_v·(T₂ − T₁) = 1.5 × 0.718 × (700 − 500) = 1.5 × 0.718 × 200 = 215.4 kJ."
+  },
+  {
+    "id": "q_fe_f1",
+    "topic": "flujo_estacionario",
+    "difficulty": "facil",
+    "prompt": "¿Cuál es la función termodinámica principal de una turbina en flujo estacionario?",
+    "options": [
+      "Consumir trabajo para comprimir un gas a alta presión",
+      "Producir potencia de eje a partir de la expansión y caída de entalpía del fluido",
+      "Acelerar un fluido sin producir ni consumir trabajo",
+      "Enfriar un fluido mediante estrangulamiento isentálpico"
+    ],
+    "correctIndex": 1,
+    "formula": "Ẇ_T = ṁ · (h₁ − h₂)",
+    "explanation": "En una turbina el fluido a alta presión y temperatura se expande sobre los álabes, reduciendo su entalpía (h₂ < h₁) para generar potencia en el eje.",
+    "diagram": "turbine"
+  },
+  {
+    "id": "q_fe_f2",
+    "topic": "flujo_estacionario",
+    "difficulty": "facil",
+    "prompt": "¿Qué distingue principalmente a una bomba hidráulica de un compresor?",
+    "options": [
+      "La bomba maneja líquidos (casi incompresibles) y el compresor maneja gases o vapores",
+      "La bomba produce trabajo y el compresor lo consume",
+      "La bomba reduce la presión del fluido y el compresor la aumenta",
+      "El compresor opera sin consumo eléctrico"
+    ],
+    "correctIndex": 0,
+    "formula": "w_bomba ≈ v·(P₂ − P₁)",
+    "explanation": "Ambos consumen trabajo para elevar la presión de un fluido en flujo estacionario, pero la bomba trabaja con líquidos (v muy pequeño y constante) y el compresor con gases compresibles.",
+    "diagram": "pump"
+  },
+  {
+    "id": "q_fe_f3",
+    "topic": "flujo_estacionario",
+    "difficulty": "facil",
+    "prompt": "¿Qué sucede con la presión y la velocidad de un fluido subsónico al atravesar una tobera adiabática?",
+    "options": [
+      "Aumenta la presión y disminuye la velocidad",
+      "Disminuye la presión y aumenta la velocidad",
+      "Ambas aumentan simultáneamente",
+      "Ambas permanecen constantes"
+    ],
+    "correctIndex": 1,
+    "formula": "h₁ + V₁²/2 = h₂ + V₂²/2  (q ≈ 0, w = 0)",
+    "explanation": "Una tobera convierte energía entálpica (y de presión) en energía cinética: la presión cae y el fluido sale acelerado a alta velocidad.",
+    "diagram": "nozzle"
+  },
+  {
+    "id": "q_fe_f4",
+    "topic": "flujo_estacionario",
+    "difficulty": "facil",
+    "prompt": "¿Qué propiedad se conserva aproximadamente entre la entrada y la salida de una válvula de estrangulamiento adiabática?",
+    "options": [
+      "La entropía (s₁ = s₂)",
+      "La presión (P₁ = P₂)",
+      "La entalpía específica (h₁ ≈ h₂)",
+      "El volumen específico (v₁ = v₂)"
+    ],
+    "correctIndex": 2,
+    "formula": "h₁ = h₂  (proceso isentálpico irreversible, Δs > 0)",
+    "explanation": "Sin trabajo (w = 0), sin calor apreciable (q ≈ 0) y con ΔEC ≈ 0, el balance de flujo estacionario da h₁ = h₂ aunque la presión cae irreversiblemente.",
+    "diagram": "throttle"
+  },
+  {
+    "id": "q_fe_m1",
+    "topic": "flujo_estacionario",
+    "difficulty": "medio",
+    "prompt": "En un ciclo de potencia de vapor (Rankine), ¿por qué se prefiere bombear líquido saturado con una bomba en lugar de comprimir mezcla bifásica o vapor con un compresor?",
+    "options": [
+      "Porque el volumen específico del líquido es cientos de veces menor, reduciendo drásticamente el trabajo requerido",
+      "Porque el líquido no cambia de presión al pasar por la bomba",
+      "Porque las bombas no necesitan electricidad",
+      "Porque la entalpía del vapor es menor que la del líquido"
+    ],
+    "correctIndex": 0,
+    "formula": "w_rev = ∫ v dP  (v_líq ≪ v_vap)",
+    "explanation": "El trabajo reversible en flujo estacionario es ∫v dP. Al tener el líquido un volumen específico muy pequeño (~0.001 m³/kg), elevar su presión cuesta poquísimo trabajo frente a un gas.",
+    "diagram": "pump"
+  },
+  {
+    "id": "q_fe_m2",
+    "topic": "flujo_estacionario",
+    "difficulty": "medio",
+    "prompt": "¿Cómo se define la eficiencia isentrópica de una turbina adiabática (η_T)?",
+    "options": [
+      "η_T = (h₁ − h₂s) / (h₁ − h₂)",
+      "η_T = (h₁ − h₂) / (h₁ − h₂s)",
+      "η_T = (h₂ − h₁) / (h₂s − h₁)",
+      "η_T = h₂ / h₁"
+    ],
+    "correctIndex": 1,
+    "formula": "η_T = w_real / w_isentrópico = (h₁ − h₂) / (h₁ − h₂s)",
+    "explanation": "La turbina real entrega menos trabajo que la ideal isentrópica (h₁ − h₂ < h₁ − h₂s), por eso η_T = (h₁ − h₂)/(h₁ − h₂s) ≤ 1. (En compresores se invierte la razón).",
+    "diagram": "turbine"
+  },
+  {
+    "id": "q_fe_m3",
+    "topic": "flujo_estacionario",
+    "difficulty": "medio",
+    "prompt": "Si un gas ideal atraviesa una válvula de estrangulamiento (h₁ = h₂), ¿qué sucede con su temperatura entre la entrada y la salida?",
+    "options": [
+      "Permanece constante (T₁ = T₂) porque para un gas ideal h solo depende de T",
+      "Aumenta siempre al doble",
+      "Cae necesariamente a la mitad",
+      "Se vuelve igual a cero absoluto"
+    ],
+    "correctIndex": 0,
+    "formula": "h = h(T)  y  h₁ = h₂  ⇒  T₁ = T₂ (gas ideal)",
+    "explanation": "Para un gas ideal la entalpía depende exclusivamente de T, por lo que un estrangulamiento isentálpico no cambia su temperatura (en gases reales sí puede variar por efecto Joule-Thomson).",
+    "diagram": "throttle"
+  },
+  {
+    "id": "q_fe_m4",
+    "topic": "flujo_estacionario",
+    "difficulty": "medio",
+    "prompt": "En un intercambiador de calor de tubos concéntricos bien aislado del exterior, dos corrientes no se mezclan. ¿Cuál es el balance energético correcto?",
+    "options": [
+      "El calor perdido por la corriente caliente lo gana la corriente fría: ṁ₁(h₁e − h₁s) = ṁ₂(h₂s − h₂e)",
+      "Las dos corrientes salen a la misma entalpía específica",
+      "La suma de temperaturas de entrada es igual a cero",
+      "El intercambiador produce trabajo mecánico igual a Δh"
+    ],
+    "correctIndex": 0,
+    "formula": "∑ ṁ_e h_e = ∑ ṁ_s h_s  (Q̇_ext = 0, Ẇ = 0)",
+    "explanation": "Tomando todo el intercambiador como volumen de control adiabático sin trabajo, la energía cedida por el fluido caliente iguala a la absorbida por el frío."
+  },
+  {
+    "id": "q_fe_d1",
+    "topic": "flujo_estacionario",
+    "difficulty": "dificil",
+    "prompt": "Una turbina de vapor adiabática recibe 5 kg/s de vapor con h₁ = 3200 kJ/kg y descarga a h₂ = 2600 kJ/kg (despreciando ΔEC y ΔEP). ¿Qué potencia entrega la turbina?",
+    "options": [
+      "600 kW",
+      "1200 kW",
+      "3000 kW (3.0 MW)",
+      "16000 kW"
+    ],
+    "correctIndex": 2,
+    "formula": "Ẇ_T = ṁ · (h₁ − h₂)",
+    "explanation": "Ẇ_T = 5 kg/s × (3200 − 2600) kJ/kg = 5 × 600 = 3000 kW = 3.0 MW.",
+    "diagram": "turbine"
+  },
+  {
+    "id": "q_fe_d2",
+    "topic": "flujo_estacionario",
+    "difficulty": "dificil",
+    "prompt": "Un compresor adiabático eleva la entalpía del aire desde h₁ = 300 kJ/kg hasta un valor isentrópico ideal h₂s = 460 kJ/kg. Si su eficiencia isentrópica es η_C = 0.80, ¿cuánto trabajo real por kg consume?",
+    "options": [
+      "128 kJ/kg",
+      "160 kJ/kg",
+      "200 kJ/kg",
+      "368 kJ/kg"
+    ],
+    "correctIndex": 2,
+    "formula": "w_C,real = (h₂s − h₁) / η_C",
+    "explanation": "El trabajo ideal es 460 − 300 = 160 kJ/kg. El compresor real requiere más trabajo por irreversibilidades: w_real = 160 / 0.80 = 200 kJ/kg.",
+    "diagram": "compressor"
+  },
+  {
+    "id": "q_fe_d3",
+    "topic": "flujo_estacionario",
+    "difficulty": "dificil",
+    "prompt": "Una bomba ideal comprime agua líquida (v = 0.001 m³/kg) desde 100 kPa hasta 2100 kPa con flujo másico ṁ = 10 kg/s. ¿Qué potencia requiere la bomba?",
+    "options": [
+      "2 kW",
+      "20 kW",
+      "200 kW",
+      "2000 kW"
+    ],
+    "correctIndex": 1,
+    "formula": "Ẇ_B = ṁ · v · (P₂ − P₁)",
+    "explanation": "w_B = 0.001 m³/kg × (2100 − 100) kPa = 2.0 kJ/kg. Luego Ẇ_B = 10 kg/s × 2.0 kJ/kg = 20 kW.",
+    "diagram": "pump"
+  },
+  {
+    "id": "q_fe_d4",
+    "topic": "flujo_estacionario",
+    "difficulty": "dificil",
+    "prompt": "Vapor entra a una tobera adiabática con velocidad despreciable (V₁ ≈ 0) y entalpía h₁ = 3050 kJ/kg, saliendo a h₂ = 2925 kJ/kg (Δh = 125 kJ/kg). ¿Cuál es la velocidad de salida V₂?",
+    "options": [
+      "15.8 m/s",
+      "250 m/s",
+      "500 m/s",
+      "1250 m/s"
+    ],
+    "correctIndex": 2,
+    "formula": "V₂ = √(2 · (h₁ − h₂))  con  1 kJ/kg = 1000 m²/s²",
+    "explanation": "Δh = 125 kJ/kg = 125,000 m²/s². Entonces V₂ = √(2 × 125,000) = √250,000 = 500 m/s.",
+    "diagram": "nozzle"
+  },
+  {
+    "id": "q_s2_f1",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "facil",
+    "prompt": "¿Qué prohíbe el enunciado de Kelvin-Planck de la Segunda Ley de la Termodinámica?",
+    "options": [
+      "Que el calor fluya de un cuerpo caliente a uno frío",
+      "Construir una máquina térmica cíclica cuyo único efecto sea absorber calor de un solo depósito y convertirlo íntegramente en trabajo",
+      "Que la entropía disminuya en un sistema enfriado",
+      "Alcanzar una eficiencia mayor al 50 %"
+    ],
+    "correctIndex": 1,
+    "formula": "W_neto < Q_H  ⇒  Q_L > 0  ⇒  η_th < 100 %",
+    "explanation": "Toda máquina térmica cíclica debe rechazar parte del calor (Q_L > 0) hacia un sumidero frío; es imposible convertir 100 % del calor de un único foco en trabajo de forma continua."
+  },
+  {
+    "id": "q_s2_f2",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "facil",
+    "prompt": "En un proceso real (irreversible) ocurrido en un sistema completamente aislado (sin calor ni trabajo con el exterior), ¿cómo es la generación de entropía S_gen?",
+    "options": [
+      "S_gen < 0",
+      "S_gen = 0",
+      "S_gen > 0",
+      "Indeterminada"
+    ],
+    "correctIndex": 2,
+    "formula": "ΔS_aislado = S_gen ≥ 0",
+    "explanation": "Por el principio de incremento de entropía, S_gen > 0 para todo proceso irreversible y S_gen = 0 únicamente en el límite ideal reversible."
+  },
+  {
+    "id": "q_s2_f3",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "facil",
+    "prompt": "¿Qué condiciones garantizan que un proceso sea isentrópico (Δs = 0)?",
+    "options": [
+      "Isotérmico e irreversible",
+      "Adiabático y reversible",
+      "Isobárico y sin fricción",
+      "Isocórico con transferencia de calor"
+    ],
+    "correctIndex": 1,
+    "formula": "ds = (δQ/T)_rev + δs_gen = 0  (si Q = 0 y s_gen = 0)",
+    "explanation": "Un proceso adiabático (Q = 0) y reversible (S_gen = 0) no cambia la entropía del fluido: Δs = 0."
+  },
+  {
+    "id": "q_s2_f4",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "facil",
+    "prompt": "¿Cuál de las siguientes causas NO genera irreversibilidades (S_gen > 0) en un dispositivo térmico?",
+    "options": [
+      "Fricción mecánica",
+      "Transferencia de calor a través de una diferencia finita de temperatura",
+      "Expansión libre sin restricción o mezclado",
+      "Compresión cuasiestática sin fricción y sin gradientes térmicos"
+    ],
+    "correctIndex": 3,
+    "formula": "Irreversibilidades: fricción, ΔT finito, mezcla, estrangulamiento",
+    "explanation": "Un proceso cuasiestático sin fricción ni gradientes finitos de T o P es internamente reversible (S_gen = 0)."
+  },
+  {
+    "id": "q_s2_m1",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "medio",
+    "prompt": "¿Puede disminuir la entropía de un sistema cerrado (ΔS_sistema < 0) durante un proceso real?",
+    "options": [
+      "Nunca, viola la Segunda Ley",
+      "Sí, siempre que salga calor del sistema y la entropía del entorno aumente lo suficiente para que S_gen = ΔS_sis + ΔS_ent ≥ 0",
+      "Sí, pero solo en gases ideales",
+      "Únicamente si el proceso es adiabático"
+    ],
+    "correctIndex": 1,
+    "formula": "S_gen = ΔS_sistema + ΔS_entorno ≥ 0",
+    "explanation": "Al enfriarse (rechazar calor), ΔS_sistema puede ser negativo, pero el entorno gana aún más entropía, de modo que la entropía total (universo) siempre aumenta o se mantiene."
+  },
+  {
+    "id": "q_s2_m2",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "medio",
+    "prompt": "Para un sistema que completa un ciclo, la desigualdad de Clausius establece ∮(δQ/T) ≤ 0. ¿Qué indica ∮(δQ/T) < 0?",
+    "options": [
+      "Un ciclo imposible",
+      "Un ciclo reversible ideal",
+      "Un ciclo irreversible real (con generación de entropía S_gen > 0)",
+      "Un ciclo que viola la Primera Ley"
+    ],
+    "correctIndex": 2,
+    "formula": "∮(δQ / T) = −S_gen ≤ 0",
+    "explanation": "La igualdad (= 0) corresponde a ciclos totalmente reversibles; valores menores que 0 corresponden a ciclos reales irreversibles; > 0 es imposible."
+  },
+  {
+    "id": "q_s2_m3",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "medio",
+    "prompt": "¿Por qué un refrigerador que mueve calor de 260 K a 300 K sin trabajo de entrada viola el enunciado de Clausius?",
+    "options": [
+      "Porque viola la conservación de masa",
+      "Porque ningún dispositivo cíclico puede transferir calor de un cuerpo frío a uno caliente sin efecto externo (trabajo)",
+      "Porque 260 K es menor que cero absoluto",
+      "Porque el COP sería igual a 1"
+    ],
+    "correctIndex": 1,
+    "formula": "Q_H = Q_L + W_entrada  (W_entrada > 0)",
+    "explanation": "El enunciado de Clausius prohíbe el flujo neto espontáneo de calor de un foco frío a uno caliente sin aporte de trabajo externo."
+  },
+  {
+    "id": "q_s2_m4",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "medio",
+    "prompt": "¿Qué representa el área bajo la curva de un proceso internamente reversible en un diagrama T-s?",
+    "options": [
+      "El trabajo específico de frontera",
+      "El calor transferido por unidad de masa (q_rev = ∫ T ds)",
+      "El cambio de presión ΔP",
+      "La energía cinética del flujo"
+    ],
+    "correctIndex": 1,
+    "formula": "q_int,rev = ∫ T ds",
+    "explanation": "Así como ∫P dv representa trabajo reversible en P-v, la integral ∫T ds en un diagrama T-s representa el calor transferido en un proceso internamente reversible.",
+    "diagram": "ts_dome"
+  },
+  {
+    "id": "q_s2_d1",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "dificil",
+    "prompt": "Se transfieren 1200 kJ de calor desde un horno a T_H = 600 K hacia un ambiente a T_L = 300 K a través de una pared conductora en régimen estacionario. ¿Cuánta entropía se genera (S_gen)?",
+    "options": [
+      "0 kJ/K",
+      "2.0 kJ/K",
+      "4.0 kJ/K",
+      "6.0 kJ/K"
+    ],
+    "correctIndex": 1,
+    "formula": "S_gen = −Q/T_H + Q/T_L",
+    "explanation": "ΔS_horno = −1200/600 = −2.0 kJ/K; ΔS_amb = +1200/300 = +4.0 kJ/K. S_gen = −2.0 + 4.0 = +2.0 kJ/K."
+  },
+  {
+    "id": "q_s2_d2",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "dificil",
+    "prompt": "Un depósito térmico a 227 °C (500 K) recibe 2500 kJ de calor de forma isotérmica. ¿Cuál es el cambio de entropía del depósito?",
+    "options": [
+      "+11.0 kJ/K",
+      "+5.0 kJ/K",
+      "−5.0 kJ/K",
+      "+0.2 kJ/K"
+    ],
+    "correctIndex": 1,
+    "formula": "ΔS_dep = Q / T_dep  (T en Kelvin)",
+    "explanation": "T = 227 + 273 = 500 K. ΔS = +2500 kJ / 500 K = +5.0 kJ/K."
+  },
+  {
+    "id": "q_s2_d3",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "dificil",
+    "prompt": "Un gas ideal (c_p = 1.0 kJ/(kg·K), R = 0.287 kJ/(kg·K)) duplica su temperatura (T₂/T₁ = 2) manteniendo presión constante (P₂ = P₁). Sabiendo que ln(2) ≈ 0.693, ¿cuál es su cambio de entropía Δs?",
+    "options": [
+      "0.287 kJ/(kg·K)",
+      "0.406 kJ/(kg·K)",
+      "0.693 kJ/(kg·K)",
+      "1.000 kJ/(kg·K)"
+    ],
+    "correctIndex": 2,
+    "formula": "Δs = c_p·ln(T₂/T₁) − R·ln(P₂/P₁)",
+    "explanation": "Como P₂ = P₁, ln(P₂/P₁) = 0. Así Δs = 1.0 × ln(2) = 0.693 kJ/(kg·K)."
+  },
+  {
+    "id": "q_s2_d4",
+    "topic": "segunda_ley_entropia",
+    "difficulty": "dificil",
+    "prompt": "Un bloque sólido de hierro (m·c = 2.0 kJ/K) se calienta de 300 K a 600 K (ln 2 ≈ 0.693). ¿Cuál es el cambio de entropía del bloque?",
+    "options": [
+      "0.693 kJ/K",
+      "1.386 kJ/K",
+      "2.000 kJ/K",
+      "3.465 kJ/K"
+    ],
+    "correctIndex": 1,
+    "formula": "ΔS = m·c·ln(T₂ / T₁)",
+    "explanation": "Para sólidos o líquidos con calor específico constante: ΔS = 2.0 × ln(600 / 300) = 2.0 × 0.693 = 1.386 kJ/K."
+  },
+  {
+    "id": "q_cm_f1",
+    "topic": "ciclos_maquinas",
+    "difficulty": "facil",
+    "prompt": "¿De qué cuatro procesos reversibles consta un ciclo de Carnot?",
+    "options": [
+      "Dos isobáricos y dos isocóricos",
+      "Dos isotérmicos y dos adiabáticos reversibles (isentrópicos)",
+      "Dos isotérmicos y dos isobáricos",
+      "Dos isocóricos y dos adiabáticos"
+    ],
+    "correctIndex": 1,
+    "formula": "Carnot: 2 isotérmicos (T_H, T_L) + 2 isentrópicos (Δs = 0)",
+    "explanation": "El ciclo de Carnot forma un rectángulo en el diagrama T-s: absorción y rechazo de calor isotérmicos conectados por expansión y compresión isentrópicas.",
+    "diagram": "carnot"
+  },
+  {
+    "id": "q_cm_f2",
+    "topic": "ciclos_maquinas",
+    "difficulty": "facil",
+    "prompt": "¿Cómo se relaciona el coeficiente de desempeño de una bomba de calor (COP_BC) con el de un refrigerador (COP_R) operando entre las mismas temperaturas?",
+    "options": [
+      "COP_BC = COP_R − 1",
+      "COP_BC = COP_R + 1",
+      "COP_BC = 1 / COP_R",
+      "COP_BC = COP_R"
+    ],
+    "correctIndex": 1,
+    "formula": "COP_BC = Q_H / W_neto = (Q_L + W_neto) / W_neto = COP_R + 1",
+    "explanation": "Como Q_H = Q_L + W_neto, el efecto útil en calefacción (Q_H) siempre supera al de enfriamiento (Q_L) en exactamente 1 unidad de trabajo."
+  },
+  {
+    "id": "q_cm_f3",
+    "topic": "ciclos_maquinas",
+    "difficulty": "facil",
+    "prompt": "¿Qué fluido y qué cuatro equipos básicos forman el ciclo ideal de Rankine simple?",
+    "options": [
+      "Aire en compresor, cámara de combustión, turbina y escape",
+      "Agua/vapor en bomba, caldera, turbina y condensador",
+      "Refrigerante en compresor, válvula y dos evaporadores",
+      "Gas ideal en ciclo de encendido por chispa"
+    ],
+    "correctIndex": 1,
+    "formula": "Rankine: Bomba (1→2), Caldera (2→3), Turbina (3→4), Condensador (4→1)",
+    "explanation": "El ciclo Rankine es la base de las centrales termoeléctricas de vapor y consta de bomba, caldera, turbina y condensador."
+  },
+  {
+    "id": "q_cm_f4",
+    "topic": "ciclos_maquinas",
+    "difficulty": "facil",
+    "prompt": "En el ciclo ideal de Brayton (turbinas de gas), ¿a qué condición ocurren la adición de calor y el rechazo de calor?",
+    "options": [
+      "A volumen constante",
+      "A presión constante",
+      "A temperatura constante",
+      "A entalpía constante"
+    ],
+    "correctIndex": 1,
+    "formula": "Brayton: 2 isentrópicos + 2 isobáricos",
+    "explanation": "El ciclo Brayton modela las turbinas de gas mediante compresión isentrópica, combustión isobárica, expansión isentrópica en turbina y enfriamiento isobárico."
+  },
+  {
+    "id": "q_cm_m1",
+    "topic": "ciclos_maquinas",
+    "difficulty": "medio",
+    "prompt": "Un inventor afirma haber construido una máquina térmica que opera entre 27 °C y 327 °C con una eficiencia térmica del 55 %. ¿Es esto posible?",
+    "options": [
+      "Sí, porque 55 % es menor que 100 %",
+      "No, porque su eficiencia máxima de Carnot es 50 %",
+      "Sí, si usa un gas ideal monoatómico",
+      "No, porque la eficiencia mínima debe ser 60 %"
+    ],
+    "correctIndex": 1,
+    "formula": "η_Carnot = 1 − T_L/T_H = 1 − 300/600 = 0.50 (50 %)",
+    "explanation": "En Kelvin, T_L = 27 + 273 = 300 K y T_H = 327 + 273 = 600 K. Ninguna máquina entre esas temperaturas puede superar η_Carnot = 50 %.",
+    "diagram": "carnot"
+  },
+  {
+    "id": "q_cm_m2",
+    "topic": "ciclos_maquinas",
+    "difficulty": "medio",
+    "prompt": "En el ciclo Otto ideal (motores de gasolina), ¿cómo mejora la eficiencia térmica al aumentar la relación de compresión r = V_max / V_min?",
+    "options": [
+      "Disminuye porque sube el trabajo de compresión",
+      "Aumenta, según η_Otto = 1 − 1 / r^(k−1)",
+      "No cambia con r",
+      "Se vuelve negativa para r > 8"
+    ],
+    "correctIndex": 1,
+    "formula": "η_Otto = 1 − 1 / r^(k−1)",
+    "explanation": "Mayor relación de compresión r eleva la temperatura y presión antes de la combustión, aumentando la eficiencia térmica ideal (limitada en la práctica por detonación)."
+  },
+  {
+    "id": "q_cm_m3",
+    "topic": "ciclos_maquinas",
+    "difficulty": "medio",
+    "prompt": "Dos máquinas térmicas reversibles operan entre los mismos depósitos T_H y T_L, una usando aire y otra usando vapor de agua. ¿Cómo se comparan sus eficiencias?",
+    "options": [
+      "La de aire es más eficiente",
+      "La de vapor es más eficiente por el calor latente",
+      "Tienen exactamente la misma eficiencia térmica",
+      "Depende de la masa de fluido"
+    ],
+    "correctIndex": 2,
+    "formula": "η_rev = 1 − T_L / T_H  (independiente del fluido de trabajo)",
+    "explanation": "Por el principio de Carnot, toda máquina reversible entre dos mismos focos térmicos posee exactamente la misma eficiencia, sin importar la sustancia de trabajo.",
+    "diagram": "carnot"
+  },
+  {
+    "id": "q_cm_m4",
+    "topic": "ciclos_maquinas",
+    "difficulty": "medio",
+    "prompt": "¿Por qué puede ser mayor que 1 (por ejemplo, COP = 3.5) el coeficiente de desempeño de un refrigerador o bomba de calor sin violar la conservación de la energía?",
+    "options": [
+      "Porque el COP mide calor trasladado entre focos frente al trabajo aportado, no creación de energía",
+      "Porque la Segunda Ley no aplica a refrigeradores",
+      "Porque el compresor crea energía interna adicional",
+      "Porque la eficiencia supera el 100 %"
+    ],
+    "correctIndex": 0,
+    "formula": "Q_H = Q_L + W_neto  ⇒  Q_L / W_neto puede ser > 1",
+    "explanation": "El refrigerador no 'crea' el calor Q_L; simplemente lo bombea desde el espacio frío gastando un trabajo menor W_neto. Por eso COP > 1 es normal y deseable."
+  },
+  {
+    "id": "q_cm_d1",
+    "topic": "ciclos_maquinas",
+    "difficulty": "dificil",
+    "prompt": "Una máquina térmica de Carnot opera entre una fuente a T_H = 1000 K y un sumidero a T_L = 300 K, recibiendo Q̇_H = 500 kW. ¿Cuál es la potencia neta que produce?",
+    "options": [
+      "150 kW",
+      "300 kW",
+      "350 kW",
+      "500 kW"
+    ],
+    "correctIndex": 2,
+    "formula": "η_Carnot = 1 − T_L/T_H  ;  Ẇ_neto = η · Q̇_H",
+    "explanation": "η = 1 − 300/1000 = 0.70 (70 %). Luego Ẇ_neto = 0.70 × 500 kW = 350 kW (y rechaza 150 kW).",
+    "diagram": "carnot"
+  },
+  {
+    "id": "q_cm_d2",
+    "topic": "ciclos_maquinas",
+    "difficulty": "dificil",
+    "prompt": "Un refrigerador comercial extrae calor de un cuarto frío a razón de Q̇_L = 12 kW consumiendo una potencia eléctrica de Ẇ_neto = 4 kW. ¿Cuánto calor rechaza hacia la cocina (Q̇_H) y cuál es su COP_R?",
+    "options": [
+      "Q̇_H = 8 kW, COP_R = 2",
+      "Q̇_H = 16 kW, COP_R = 3",
+      "Q̇_H = 16 kW, COP_R = 4",
+      "Q̇_H = 12 kW, COP_R = 3"
+    ],
+    "correctIndex": 1,
+    "formula": "Q̇_H = Q̇_L + Ẇ_neto  ;  COP_R = Q̇_L / Ẇ_neto",
+    "explanation": "Por Primera Ley: Q̇_H = 12 + 4 = 16 kW. Su desempeño es COP_R = 12 / 4 = 3.0."
+  },
+  {
+    "id": "q_cm_d3",
+    "topic": "ciclos_maquinas",
+    "difficulty": "dificil",
+    "prompt": "Una bomba de calor reversible de Carnot mantiene una casa a T_H = 300 K tomando calor del exterior a T_L = 250 K. ¿Cuál es su COP_BC teórico máximo?",
+    "options": [
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0"
+    ],
+    "correctIndex": 2,
+    "formula": "COP_BC,Carnot = T_H / (T_H − T_L)",
+    "explanation": "COP_BC,max = 300 / (300 − 250) = 300 / 50 = 6.0 (y su COP_R equivalente sería 5.0)."
+  },
+  {
+    "id": "q_cm_d4",
+    "topic": "ciclos_maquinas",
+    "difficulty": "dificil",
+    "prompt": "Una planta térmica de vapor (Rankine) recibe Q̇_caldera = 100 MW, su turbina produce Ẇ_T = 42 MW y su bomba consume Ẇ_B = 2 MW. ¿Cuál es la eficiencia térmica neta del ciclo?",
+    "options": [
+      "38 %",
+      "40 %",
+      "42 %",
+      "44 %"
+    ],
+    "correctIndex": 1,
+    "formula": "η_th = (Ẇ_T − Ẇ_B) / Q̇_caldera",
+    "explanation": "La potencia neta es Ẇ_neto = 42 − 2 = 40 MW. Entonces η_th = 40 / 100 = 0.40 = 40 %."
+  }
+]
